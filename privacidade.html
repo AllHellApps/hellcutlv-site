@@ -10,7 +10,7 @@
 <main>
   <p><a href="index.html">← HELLCUTLV</a></p>
   <h1>Política de Privacidade</h1>
-  <p class="small">Última atualização: 27 de novembro de 2026</p>
+  <p class="small">Última atualização: 21 de dezembro de 2026</p>
 
   <p>Esta política explica quais dados o HELLCUTLV usa, para quê e como você controla isso, de acordo com a Lei Geral
     de Proteção de Dados (Lei 13.709/2018 — LGPD).</p>
@@ -29,6 +29,9 @@
     pedir a exclusão pelo contato abaixo.</p>
 
   <h2>2. Dados da sua conta Google / YouTube</h2>
+  <p>O HELLCUTLV usa os <strong>Serviços de API do YouTube</strong> (YouTube API Services). Ao conectar o YouTube você
+    concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>; o tratamento de dados pelo
+    Google segue a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
   <p>Se você clicar em “Conectar YouTube”, o Google pede sua autorização para o HELLCUTLV acessar a
     <strong>YouTube Data API</strong> e a <strong>YouTube Analytics API</strong> com as permissões abaixo:</p>
   <ul>
@@ -36,10 +39,12 @@
       canal os cortes que você escolheu, com o título, a descrição e a data de publicação que você definiu.</li>
     <li><strong>Ver dados da conta do YouTube</strong> (<code>youtube.readonly</code>): usada só para ler o
       <strong>nome e a foto do canal</strong> conectado, para você escolher em qual canal cada corte vai quando conecta
-      mais de um, e para ler os números públicos (views, likes, comentários) dos cortes que o próprio programa postou.</li>
-    <li><strong>Ver relatórios do YouTube Analytics</strong> (<code>yt-analytics.readonly</code>): usada só para ler a
-      <strong>retenção</strong> (engaged views, % médio assistido e duração média) dos cortes que o programa postou,
-      mostrada no painel de Resultados para você saber o que funciona no seu canal.</li>
+      mais de um; o <strong>número de inscritos</strong> do seu canal; os números (views, likes, comentários) dos cortes que
+      o próprio programa postou; e, quando você usa o Caçador ou o Analisador de virais, para <strong>buscar vídeos e
+      canais públicos</strong> sobre o assunto que você digitou (título, canal, data, duração, views e likes).</li>
+    <li><strong>Ver relatórios do YouTube Analytics</strong> (<code>yt-analytics.readonly</code>): usada só para ler as
+      engaged views, o % médio assistido e a duração média dos cortes que o programa postou e as views de Shorts do seu
+      canal nos últimos 90 dias, mostrados a você no painel de Resultados.</li>
     <li><strong>Gerenciar seus vídeos do YouTube</strong> (<code>youtube.force-ssl</code>) — só na versão usada pelo
       dono do HELLCUTLV no próprio site, não no programa vendido: usada <strong>apenas</strong> pela função “Lives
       automáticas”, que o próprio dono do canal liga, para mudar o <strong>título, a descrição, as tags, a categoria, o
@@ -49,9 +54,22 @@
   <p>O programa não apaga vídeos e não mexe em comentários. Além do envio dos cortes, a única alteração feita no canal é
     a da função “Lives automáticas” descrita acima, e só quando o dono do canal cria esse modelo. Os números lidos ficam
     só no computador onde o programa roda.</p>
+  <p><strong>O que o programa vendido faz com os números (versão 1.0.10 em diante).</strong> Ele mostra os números a você
+    como o YouTube os informa, com somas e porcentagens simples. Ele não cria notas próprias com eles, não os mistura com
+    os de outras redes, não os usa para treinar ou orientar inteligência artificial e não os envia a serviços de IA nem ao
+    serviço de avisos (ntfy).</p>
+  <p><strong>No site operado pelo dono do HELLCUTLV</strong> (usado por ele e por quem tem login nele, com outro projeto do
+    Google), os números dos cortes postados também servem para a edição aprender o que funciona no canal: títulos e
+    desempenho resumido podem ir para o serviço de inteligência artificial configurado, e o resumo diário de avisos (ntfy)
+    pode trazer o total de views.</p>
+  <p><strong>Por quanto tempo.</strong> As estatísticas do YouTube são apagadas quando passam de <strong>30 dias</strong> sem
+    serem conferidas de novo com o YouTube (o que só acontece enquanto você autoriza e o vídeo existe). Os dados de vídeos
+    públicos encontrados nas buscas são apagados em até 30 dias. <strong>Ao desconectar o canal</strong>, o programa
+    apaga na hora o acesso e as estatísticas daquele canal e, no programa vendido, pede ao Google o cancelamento da
+    autorização. Isso não apaga nada que esteja guardado no YouTube.</p>
   <p>O token de acesso fornecido pelo Google é guardado <strong>criptografado</strong> no seu computador e usado
-    apenas para essas ações. Ele não é vendido, compartilhado nem usado para publicidade, e nenhum dado obtido das
-    APIs do Google é transferido a terceiros.</p>
+    apenas para essas ações. Ele não é vendido, compartilhado nem usado para publicidade. No programa vendido, nenhum
+    dado obtido das APIs do Google é transferido a terceiros.</p>
   <p>O uso de informações recebidas das APIs do Google segue a
     <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos
     Serviços de API do Google</a>, incluindo os requisitos de uso limitado. Ao usar o envio para o YouTube, você
@@ -78,8 +96,12 @@
   <p>Algumas funções dependem de serviços externos que <strong>você</strong> escolhe ligar com as suas próprias
     chaves. Quando ligados, o programa envia a eles somente o necessário:</p>
   <ul>
-    <li><strong>Groq</strong> (transcrição e inteligência artificial): o áudio e o texto dos trechos do vídeo.</li>
-    <li><strong>ElevenLabs</strong> (efeitos sonoros): a descrição do som a ser gerado.</li>
+    <li><strong>Groq, Google Gemini ou outro serviço de IA que você configurar</strong> (transcrição, escolha dos cortes,
+      textos e revisão): o áudio, o texto e alguns quadros dos trechos do vídeo.</li>
+    <li><strong>ntfy</strong> (avisos no celular, se você cadastrar um tópico): o texto do aviso, como o título do corte pronto
+      ou postado.</li>
+    <li><strong>ElevenLabs</strong> (narração, dublagem e efeitos sonoros): o texto a ser falado, o áudio do corte a
+      ser dublado ou a descrição do som.</li>
     <li><strong>Upload-Post</strong> (postagem no TikTok e Instagram): o corte e o texto da postagem.</li>
     <li><strong>YouTube / Twitch</strong>: o link do vídeo que você colou, para baixar o vídeo e ler o chat público.</li>
   </ul>
@@ -89,20 +111,27 @@
   <ul>
     <li>Você pode desconectar o YouTube e o TikTok a qualquer momento nas Configurações do HELLCUTLV.</li>
     <li>Você também pode revogar o acesso direto no Google, em
-      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>.
+      Nesse caso, as estatísticas guardadas são apagadas em até 30 dias, ou na hora se você também desconectar o canal no
+      programa.</li>
+    <li>Você pode pedir a exclusão dos seus dados pelo contato abaixo; respondemos em até 7 dias.</li>
     <li>Para apagar todos os dados, basta excluir os pedidos no programa ou desinstalá-lo e apagar a pasta dele:
       como tudo fica no seu computador, nada permanece conosco.</li>
   </ul>
 
-  <h2>5. Crianças</h2>
+  <h2>5. Cookies</h2>
+  <p>O programa guarda no seu navegador um cookie de sessão (para você continuar logado) e preferências de tela. Não
+    usamos cookies de publicidade. Prévias de vídeos do YouTube e páginas de login são carregadas dos sites deles, que
+    podem usar cookies próprios.</p>
+
+  <h2>6. Crianças</h2>
   <p>O HELLCUTLV não é direcionado a menores de 18 anos.</p>
 
-  <h2>6. Alterações</h2>
+  <h2>7. Alterações</h2>
   <p>Se esta política mudar, a data no topo será atualizada nesta página.</p>
 
-  <h2>7. Contato</h2>
-  <p>Dúvidas sobre privacidade: use o e-mail de suporte exibido na tela de autorização do Google ao conectar o
-    YouTube.</p>
+  <h2>8. Contato</h2>
+  <p>Dúvidas sobre privacidade: escreva para <a href="mailto:hellcutlv.suporte@gmail.com">hellcutlv.suporte@gmail.com</a>.</p>
 
   <footer><a href="index.html">Início</a> · <a href="termos.html">Termos de Uso</a></footer>
 </main>

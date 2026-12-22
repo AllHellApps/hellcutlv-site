@@ -1,7 +1,7 @@
 // Gerado por HELLCUTLV/docs/vendas/site/gerar_funcoes.py a partir de lista.py — não edite à mão.
 window.HC_FUNCOES = {
- "versao": "1.0.9",
- "data": "04/12/2026",
+ "versao": "1.0.10",
+ "data": "21/12/2026",
  "total": 57,
  "grupos": [
   {
@@ -10,8 +10,7 @@ window.HC_FUNCOES = {
     {
      "e": "🔗",
      "n": "Cola o link e pronto",
-     "t": "Cola o link de uma live ou vídeo (YouTube, Twitch, Kick, TikTok e outros). O HELLCUTLV baixa, transcreve e corta sozinho em vertical.",
-     "novo": "vídeos do YouTube com login (cookies.txt) voltaram a baixar e o arquivo de cookies estragado é ignorado com explicação"
+     "t": "Cola o link de uma live ou vídeo (YouTube, Twitch, Kick, TikTok e outros). O HELLCUTLV baixa, transcreve e corta sozinho em vertical."
     },
     {
      "e": "🎯",
@@ -31,8 +30,7 @@ window.HC_FUNCOES = {
     {
      "e": "🔴",
      "n": "Corta a live AO VIVO",
-     "t": "Acompanha uma live enquanto ela acontece e solta cortes a cada 5–30 minutos, sem repetir trecho.",
-     "novo": "parte que falha é refeita em 2 minutos (não para o acompanhamento)"
+     "t": "Acompanha uma live enquanto ela acontece e solta cortes a cada 5–30 minutos, sem repetir trecho."
     },
     {
      "e": "👀",
@@ -119,14 +117,12 @@ window.HC_FUNCOES = {
      "e": "🌎",
      "n": "Legenda traduzida e dublagem",
      "t": "Fala em inglês vira legenda em português. Dá para dublar o corte para outra língua.",
-     "novo": "streamer gringo: legenda, narração e título saem em português sozinhos",
      "plano": "dublagem (a legenda traduzida continua incluída)"
     },
     {
      "e": "🖼️",
      "n": "Capas (thumbnails) automáticas",
      "t": "Escolhe o melhor quadro do rosto, escreve o texto da capa e monta em pé e deitada. A IA de imagem é opcional.",
-     "novo": "a capa vai no 1º quadro do vídeo (a grade do perfil mostra o título) e capa com IA grátis (Cloudflare/Pollinations)",
      "plano": "capa caprichada com IA de imagem (a capa normal continua incluída)"
     },
     {
@@ -162,8 +158,7 @@ window.HC_FUNCOES = {
     {
      "e": "🔎",
      "n": "Detalhes do jogo (narrado)",
-     "t": "Monta sozinho um Short \"Detalhes REALISTAS do GTA 6\": garimpa na internet vídeos de detalhes do jogo (ou os links que você colar), escreve o roteiro de cada detalhe em batidas (normal → ação → resultado), a IA de visão confere cada imagem e acha o objeto, recorta perto dele e narra com a sua voz — seta no detalhe, legenda palavra por palavra e \"inscreva-se\" no fim.",
-     "novo": "novo"
+     "t": "Monta sozinho um Short \"Detalhes REALISTAS do GTA 6\": garimpa na internet vídeos de detalhes do jogo (ou os links que você colar), escreve o roteiro de cada detalhe em batidas (normal → ação → resultado), a IA de visão confere cada imagem e acha o objeto, recorta perto dele e narra com a sua voz — seta no detalhe, legenda palavra por palavra e \"inscreva-se\" no fim."
     }
    ]
   },
@@ -193,8 +188,7 @@ window.HC_FUNCOES = {
     {
      "e": "🧠",
      "n": "Editor AI que aprende com você",
-     "t": "O Editor AI assiste o corte como um editor de verdade: dá nota ao gancho, ao ritmo e ao final, acha menu do jogo e tela parada, diz o que um editor consertaria e a chance (%) de viralizar. Você recusa com o motivo e ele aprende o SEU gosto.",
-     "novo": "Liberar também ensina: marque o que você gostou e ele repete"
+     "t": "O Editor AI assiste o corte como um editor de verdade: dá nota ao gancho, ao ritmo e ao final, acha menu do jogo e tela parada, diz o que um editor consertaria e a chance (%) de viralizar. Você recusa com o motivo e ele aprende o SEU gosto."
     }
    ]
   },
@@ -209,8 +203,7 @@ window.HC_FUNCOES = {
     {
      "e": "📲",
      "n": "TikTok e Instagram em 2 toques",
-     "t": "O corte vai para a fila \"Para postar\" com a legenda copiada: no celular é Compartilhar → app; no PC abre o TikTok Studio com o vídeo baixado.",
-     "novo": "Instagram manda um Reel por vez por conta (não trava mais em \"processando\")"
+     "t": "O corte vai para a fila \"Para postar\" com a legenda copiada: no celular é Compartilhar → app; no PC abre o TikTok Studio com o vídeo baixado."
     },
     {
      "e": "👥",
@@ -246,12 +239,14 @@ window.HC_FUNCOES = {
     {
      "e": "📊",
      "n": "Resultados com retenção",
-     "t": "Views, likes, comentários e onde o público sai de cada post — no mesmo lugar."
+     "t": "Views, likes, comentários e quanto do vídeo o público assistiu, post por post.",
+     "novo": "números de cada rede no seu próprio quadro; o que passa de 30 dias sem atualizar é apagado"
     },
     {
      "e": "🧠",
      "n": "A edição aprende sozinha",
-     "t": "Compara os seus posts e ajusta a edição: mais zoom, pausa menor, o tipo de gancho que funciona no SEU canal."
+     "t": "Aprende com os cortes que você aprova ou recusa, com a receita ativa e com os seus Reels: mais zoom, pausa menor, outro tipo de gancho.",
+     "novo": "aprende com o que você aprova ou recusa e com os seus Reels; não usa mais os números do YouTube (regra do YouTube)"
     },
     {
      "e": "🔬",
@@ -262,17 +257,18 @@ window.HC_FUNCOES = {
     {
      "e": "🆎",
      "n": "Teste A/B do gancho",
-     "t": "Posta o mesmo corte com aberturas diferentes e descobre qual segura mais gente."
+     "t": "Posta com aberturas diferentes e compara o resultado nos seus Reels."
     },
     {
      "e": "💰",
      "n": "Meta de monetização",
-     "t": "Mostra quanto falta para monetizar o canal e, quando um corte explode, corta mais momentos parecidos da mesma live."
+     "t": "Mostra os inscritos e as views de Shorts do canal ao lado da meta do YouTube."
     },
     {
      "e": "🤝",
-     "n": "Campanhas e oportunidades",
-     "t": "Acompanha campanhas pagas por mil views e mostra quais streamers têm muita procura e pouco canal de corte."
+     "n": "Campanhas pagas",
+     "t": "Organiza as campanhas que pagam por mil views: põe o texto obrigatório na legenda e lista os posts de cada uma.",
+     "novo": "views do YouTube aparecem separadas, fora da conta do valor"
     }
    ]
   },
@@ -282,8 +278,7 @@ window.HC_FUNCOES = {
     {
      "e": "💻",
      "n": "Roda no seu PC",
-     "t": "Programa para Windows: os vídeos ficam com você. Assistente mostra como pegar cada chave grátis. Funciona até sem nenhuma chave.",
-     "novo": "mensagem clara quando o Windows bloqueia o ffmpeg e bibliotecas atualizadas (falhas de segurança corrigidas)"
+     "t": "Programa para Windows: os vídeos ficam com você. Assistente mostra como pegar cada chave grátis. Funciona até sem nenhuma chave."
     },
     {
      "e": "⬆️",
@@ -293,8 +288,7 @@ window.HC_FUNCOES = {
     {
      "e": "🧭",
      "n": "Menu lateral e busca (Ctrl+K)",
-     "t": "Menu organizado em Cortar / Revisar / Postar / Sistema e uma busca que acha qualquer página ou configuração pelo nome. Esc volta, botões ↑ ↓ sobem e descem a página.",
-     "novo": "Configurações em abas por grupo, Redes sociais com um cartão por rede, página do pedido mais organizada e ícone ao lado de cada campo que abre a página da chave ou a aula"
+     "t": "Menu organizado em Cortar / Revisar / Postar / Sistema e uma busca que acha qualquer página ou configuração pelo nome. Esc volta, botões ↑ ↓ sobem e descem a página."
     },
     {
      "e": "🔐",
@@ -304,8 +298,7 @@ window.HC_FUNCOES = {
     {
      "e": "⏸️",
      "n": "Pausar, continuar e limpar o disco",
-     "t": "Pausa um corte pesado e continua depois. Limpa os vídeos antigos sozinho para não encher o HD.",
-     "novo": "IAs grátis no limite: o pedido pausa e continua sozinho quando elas liberam (aviso no canto); Sair com corte rodando pausa e desliga sem travar"
+     "t": "Pausa um corte pesado e continua depois. Limpa os vídeos antigos sozinho para não encher o HD."
     },
     {
      "e": "📲",
@@ -331,8 +324,7 @@ window.HC_FUNCOES = {
     {
      "e": "🐞",
      "n": "Reports: bug ou sugestão",
-     "t": "Achou um erro ou teve uma ideia? Mande pelo menu Reports com print (até 4, cola com Ctrl+V). O programa junta sozinho o diagnóstico (versão, Windows, últimos erros — nunca as suas chaves) e a resposta da equipe aparece ali mesmo. No erro de um pedido tem o botão \"Reportar este erro\".",
-     "novo": "novo"
+     "t": "Achou um erro ou teve uma ideia? Mande pelo menu Reports com print (até 4, cola com Ctrl+V). O programa junta sozinho o diagnóstico (versão, Windows, últimos erros — nunca as suas chaves) e a resposta da equipe aparece ali mesmo. No erro de um pedido tem o botão \"Reportar este erro\"."
     }
    ]
   }
